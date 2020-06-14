@@ -1,0 +1,11 @@
+Sovelluksen back-end on toteutettu käyttäen teknologioita Node.js ja Express. Sovelluksen back-endiin on määritelty joukko reittejä, joiden kautta sovellus tarjoaa käyttäjille REST-rajapinnan. Rajapinnan kautta tietokannasta voidaan pyytää dataa, muokata tietokannan dataa ja tietokantaan voidaan lähettää dataa. Rajapinta lähettää ja vastaanottaa dataa JSON-formaatissa. 
+
+Rajapinnan käyttö tapahtuu lähettämällä palvelimelle erilaisilla HTTP-metodeilla varustettuja HTTP-pyyntöjä. Sovelluksessa käytössä olevat HTTP-metodit ovat GET, PUT, POST ja DELETE. GET-pyynnöt palauttavat dataa tietokannasta. PUT-pyynnöt muuttavat tietokannassa olevaa dataa. POST-pyynnöillä tietokantaan lisätään dataa ja DELETE-pyynnöillä tietokannasta poistetaan dataa. 
+
+Osa sovelluksessa käytössä olevista GET-pyyntöihin vastaavista reiteistä on avoimia, mutta suurin osa sovelluksen reiteistä on suojattuja, ja ne vaativat käyttäjän tunnistautuvan pyynnön mukana lähetettävällä JSON Web Tokenilla eli JWT-tokenilla. Käyttäjä saa sovellukselta tunnin voimassa olevan JWT-tokenin kirjautumalla sovellukseen sisään. Sisäänkirjautuminen edellyttää olemassa olevaa käyttäjätiliä ja siihen liittyvän nimen sekä salasanan lähettämistä palvelimelle.
+
+Suojatut reitit tarkistavat, että pyynnön mukana on lähetetty oikein muotoiltu ja edelleen voimassa oleva JWT-token. Ellei JWT-tokenia ole kutsun mukana, JWT-token ei ole voimassa tai siinä on jotain muuta vikaa, pyyntö hylätään. Sanakirjaan sisältöä lisäävät POST-pyyntöihin vastaavat reitit lähettävät JWT-tokenilla tunnistautuneelle käyttäjälle vastauksen yhteydessä uuden JWT-tokenin, jolloin käyttäjän voimassa oleva sessio pitenee automaattisesti.
+
+Kaikki POST- ja PUT-pyyntöihin vastaavat reitit tarkistavat, että pyynnön mukana on lähetetty kaikki tarvittava data pyynnön body-osassa olevassa JSON-objektissa. Mikäli kaikkea tarvittavaa dataa ei ole lähetetty, pyyntö hylätään. Sanakirjaan sisältöä lisäävät ja sanakirjan sisältöä muokkaavat reitit käsittelevät syötetyn datan automaattisesti siten, että syötettyjen merkkijonojen ensimmäiset kirjaimet muunnetaan aina samaan, erikseen määriteltyyn aakkoslajiin.
+
+Kattava kuvaus reiteistä löytyy osoitteesta [https://github.com/ArttuYlikotila/RainbowDictionary/wiki/Reitit](https://github.com/ArttuYlikotila/RainbowDictionary/wiki/Reitit)
