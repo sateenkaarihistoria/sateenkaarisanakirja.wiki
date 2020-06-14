@@ -8,4 +8,4 @@ Suojatut reitit tarkistavat, että pyynnön mukana on lähetetty oikein muotoilt
 
 Kaikki POST- ja PUT-pyyntöihin vastaavat reitit tarkistavat, että pyynnön mukana on lähetetty kaikki tarvittava data pyynnön body-osassa olevassa JSON-objektissa. Mikäli kaikkea tarvittavaa dataa ei ole lähetetty, pyyntö hylätään. Sanakirjaan sisältöä lisäävät ja sanakirjan sisältöä muokkaavat reitit käsittelevät syötetyn datan automaattisesti siten, että syötettyjen merkkijonojen ensimmäiset kirjaimet muunnetaan aina samaan, erikseen määriteltyyn aakkoslajiin.
 
-Kattava kuvaus reiteistä löytyy osoitteesta [https://github.com/ArttuYlikotila/RainbowDictionary/wiki/Reitit](https://github.com/ArttuYlikotila/RainbowDictionary/wiki/Reitit)
+Kattava kuvaus reiteistä löytyy osoitteesta [https://github.com/sateenkaarihistoria/sateenkaarisanakirja/wiki/Reitit](https://github.com/sateenkaarihistoria/sateenkaarisanakirja/wiki/Reitit)
