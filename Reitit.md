@@ -1,5 +1,4 @@
 # Sovelluksen avoimet reitit:
-POST-pyyntö osoitteeseen `/api/kayttaja/admin` luo yhden Admin-nimisen käyttäjän vapaavalintaisella salasanalla. Reitti odottaa saavansa pyynnön body-osassa JSON-objektin, jossa on käyttäjätilin _salasana_. Reitti hylkää pyynnön, jos tietokannassa on jo olemassa Admin-niminen käyttäjä. Reitti on tarkoitettu sovelluksen käyttöönottovaiheessa Admin-tilin automaattiseen luontiin.
 
 POST-pyyntö osoitteeseen `/login` kirjaa käyttäjän sisään sovellukseen. Reitti odottaa saavansa pyynnön body-osassa JSON-objektin, jossa on _nimi_ ja _salasana_. 
 
