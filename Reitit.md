@@ -2,7 +2,7 @@
 
 POST-pyyntö osoitteeseen `/login` kirjaa käyttäjän sisään sovellukseen. Reitti odottaa saavansa pyynnön body-osassa JSON-objektin, jossa on _nimi_ ja _salasana_. 
 
-GET-pyyntö osoitteeseen `/api/hakusana` palauttaa kaikki tietokannassa olevat hakusanat ja niiden ilmentymät.
+GET-pyyntö osoitteeseen `/api/hakusana` palauttaa kaikki tietokannassa olevat hakusanat ja niiden ilmentymät. Parametreina voidaan antaa alkuvuosi ja loppuvuosi haun rajaamiseksi.
 
 GET-pyyntö osoitteeseen `/api/hakusana/:id` palauttaa yhden tietokannassa olevan hakusanan. Reitti odottaa saavansa pyynnön parametrinä halutun hakusanan _id_:n.
 
